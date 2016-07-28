@@ -6,3 +6,7 @@
 
 [藕丝空间](http://www.os373.cn)
 
+
+### 页面展示
+
+![index](http://www.os373.cn/admin/pictures//pyblog/index.png)
